@@ -1,6 +1,6 @@
 import unittest
-from src.equipment import Item
-from src.manager import InventoryManager
+from src.item import Item
+from src.inventory import InventoryManager
 
 class TestInventoryManager(unittest.TestCase):
     def setUp(self):

@@ -1,4 +1,4 @@
-from src.equipment import Item
+from src.item import Item  # Change this from 'equipment' to 'item'
 
 class InventoryManager:
     def __init__(self):
